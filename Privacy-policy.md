@@ -1,0 +1,1 @@
+MinerBlock does not collect or share any kind of data about its users.
